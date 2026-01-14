@@ -12,16 +12,27 @@ A modern Flutter application for gig and freelance services, connecting service 
 - **State Management**: Efficient state management using Provider pattern
 
 ## 📱 Screens
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/90be08ab-5f69-4b6e-8423-4768006d3041" width="220" />
-  <img src="https://github.com/user-attachments/assets/fa5ea502-5863-4955-bb4e-bc71a2d0e068" width="220" />
-  <img src="https://github.com/user-attachments/assets/648edf01-0b78-4f27-b713-703903e8c465" width="220" />
+  <img src="https://github.com/user-attachments/assets/90be08ab-5f69-4b6e-8423-4768006d3041" width="180" style="margin: 5px;" />
+  <img src="https://github.com/user-attachments/assets/fa5ea502-5863-4955-bb4e-bc71a2d0e068" width="180" style="margin: 5px;" />
+  <img src="https://github.com/user-attachments/assets/648edf01-0b78-4f27-b713-703903e8c465" width="180" style="margin: 5px;" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a65f2177-0a9a-4550-b2d4-a1d02335cd27" width="220" />
-  <img src="https://github.com/user-attachments/assets/bcd02874-32d5-4c16-877d-bbf13ec59964" width="220" />
+  <img src="https://github.com/user-attachments/assets/a65f2177-0a9a-4550-b2d4-a1d02335cd27" width="180" style="margin: 5px;" />
+  <img src="https://github.com/user-attachments/assets/bcd02874-32d5-4c16-877d-bbf13ec59964" width="180" style="margin: 5px;" />
 </p>
+
+### Screens Overview
+
+| Feature | Screenshot |
+|---------|------------|
+| **Authentication** | <img src="https://github.com/user-attachments/assets/90be08ab-5f69-4b6e-8423-4768006d3041" width="120" /> |
+| **Email Login** | <img src="https://github.com/user-attachments/assets/fa5ea502-5863-4955-bb4e-bc71a2d0e068" width="120" /> |
+| **Home Dashboard** | <img src="https://github.com/user-attachments/assets/648edf01-0b78-4f27-b713-703903e8c465" width="120" /> |
+| **Explore** | <img src="https://github.com/user-attachments/assets/a65f2177-0a9a-4550-b2d4-a1d02335cd27" width="120" /> |
+| **Profile** | <img src="https://github.com/user-attachments/assets/bcd02874-32d5-4c16-877d-bbf13ec59964" width="120" /> |
 
 - **Authentication**: Phone/Email based login system
 - **Main Screen**: Bottom navigation with Home, Explore, and Profile tabs
