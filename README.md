@@ -12,12 +12,16 @@ A modern Flutter application for gig and freelance services, connecting service 
 - **State Management**: Efficient state management using Provider pattern
 
 ## 📱 Screens
-<img width="1080" height="2323" alt="login_1" src="https://github.com/user-attachments/assets/90be08ab-5f69-4b6e-8423-4768006d3041" />
-<img width="1080" height="2331" alt="login_email" src="https://github.com/user-attachments/assets/fa5ea502-5863-4955-bb4e-bc71a2d0e068" />
-<img width="1080" height="2340" alt="home_screen" src="https://github.com/user-attachments/assets/648edf01-0b78-4f27-b713-703903e8c465" />
-<img width="1080" height="2339" alt="explore" src="https://github.com/user-attachments/assets/a65f2177-0a9a-4550-b2d4-a1d02335cd27" />
-<img width="1080" height="2331" alt="profile" src="https://github.com/user-attachments/assets/bcd02874-32d5-4c16-877d-bbf13ec59964" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/90be08ab-5f69-4b6e-8423-4768006d3041" width="220" />
+  <img src="https://github.com/user-attachments/assets/fa5ea502-5863-4955-bb4e-bc71a2d0e068" width="220" />
+  <img src="https://github.com/user-attachments/assets/648edf01-0b78-4f27-b713-703903e8c465" width="220" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a65f2177-0a9a-4550-b2d4-a1d02335cd27" width="220" />
+  <img src="https://github.com/user-attachments/assets/bcd02874-32d5-4c16-877d-bbf13ec59964" width="220" />
+</p>
 
 - **Authentication**: Phone/Email based login system
 - **Main Screen**: Bottom navigation with Home, Explore, and Profile tabs
